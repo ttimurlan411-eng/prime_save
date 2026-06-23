@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "611226454654",
+    "project_id": "prime-save",
+    "storage_bucket": "prime-save.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611226454654:android:1b8a6e7b60468f7407262f",
+        "android_client_info": {
+          "package_name": "com.example.prime_save"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDiqEKTw9foH8GW-DORan31da4uMPKc-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611226454654:android:6beb31990e0e3b8d07262f",
+        "android_client_info": {
+          "package_name": "com.timurlan.primesave"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDiqEKTw9foH8GW-DORan31da4uMPKc-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
